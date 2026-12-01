@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en" data-theme="hanle">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10100f">
+<script src="/opendash/theme-init.js"></script>
+<link rel="stylesheet" href="/opendash/styles/site.css">
+<title>Open Dash | Case study</title>
+<meta name="description" content="How Open Dash began on the Royal Enfield Tripper Dash, what builds through v1.3.5 showed, and how riders responded.">
+<link rel="canonical" href="https://subtlesayak.github.io/opendash/case-study/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Open Dash | Case study">
+<meta property="og:description" content="How Open Dash began on the Royal Enfield Tripper Dash, what builds through v1.3.5 showed, and how riders responded.">
+<meta property="og:url" content="https://subtlesayak.github.io/opendash/case-study/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%2310100f' stroke='%23d9ad58' stroke-width='2'/%3E%3Cpath d='m16 16 6-7' stroke='%23d9ad58' stroke-width='2'/%3E%3C/svg%3E">
+<style>html{scroll-behavior:smooth}body{margin:0;background:var(--site-bg,#10100f)}button,select{font:inherit}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}</style>
+</head>
+<body>
+<div id="root" data-page="case-study"><div class="odc"><style>
+.odc {
+    --base: var(--site-bg);
+    --panel: var(--site-panel);
+    --edge: var(--site-edge);
+    --ink: var(--site-ink);
+    --muted: var(--site-muted);
+    --gold: var(--site-accent);
+    --teal: var(--site-link);
+    background: var(--base);
+    color: var(--ink);
+    font-family: var(--site-font);
+    font-size: 17px;
+    line-height: 1.65;
+    position: relative;
+    width: 100%;
+    min-width: 0;
+}
+.odc-trends-page{max-width:1000px;padding-block:24px 64px}
+.odc-trends-nav{display:flex;flex-wrap:wrap;gap:8px 28px;margin:28px 0 48px;border-block:1px solid var(--edge);padding-block:12px}
+.odc-trends-nav a{display:inline-flex;align-items:center;min-height:44px;font-size:15px}
+.odc-trends-page [id]{scroll-margin-top:24px}
+.odc-return{padding-top:24px}
+.odc *, .odc *::after, .odc *::before { box-sizing: border-box; }
+.odc a { color: inherit; text-underline-offset: .24em; }
+.odc a:focus-visible { outline: 2px solid var(--teal); outline-offset: 4px; border-radius: 3px; }
+.odc p { margin: 0; }
+.odc h1, .odc h2, .odc h3 { margin: 0; text-wrap: balance; }
+.odc-wrap { width: min(1160px, 100%); margin-inline: auto; padding-inline: clamp(20px, 4vw, 40px); }
+.odc-brand, .odc-header-link, .odc-footer a { min-height: 44px; display: inline-flex; align-items: center; gap: 10px; }
+.odc-skip { position: absolute; inset-block-start: 8px; inset-inline-start: 12px; z-index: 2; padding: 10px 14px; background: var(--panel); transform: translateY(-160%); }
+.odc-skip:focus { transform: translateY(0); }
+.odc-hero { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, .85fr); gap: clamp(28px, 6vw, 82px); align-items: center; padding-block: clamp(46px, 9vw, 118px); }
+.odc-kicker, .odc-instrument-label, .odc-date { color: var(--gold); font-size: .8125rem; font-weight: 700; letter-spacing: .065em; }
+.odc h1 { margin-block: 12px 24px; font-size: clamp(2.65rem, 6vw, 5.2rem); line-height: 1.02; letter-spacing: -.062em; }
+.odc h1 span { color: var(--gold); }
+.odc .odc-lead { font-size: clamp(1.02rem, 2vw, 1.25rem); color: var(--muted); max-width: 46ch; }
+.odc-hero-figure, .odc-chart { margin: 0; min-width: 0; }
+.odc-instrument {
+    background: #e9edef;
+    border: 1px solid var(--edge);
+    border-radius: 18px;
+    padding: clamp(16px, 3vw, 30px);
+}
+.odc-instrument-flow { margin-block-start: 20px; display: grid; gap: 10px; }
+.odc-instrument-flow div { display: grid; gap: 3px; border: 1px solid var(--edge); border-radius: 9px; padding: 14px; background: var(--site-panel); }
+.odc-instrument-flow div span { font-size: .8125rem; color: var(--muted); }
+.odc-flow-arrow { color: var(--teal); line-height: 1; margin-inline-start: 14px; }
+.odc-hero-figure figcaption, .odc .odc-caption { margin-block-start: 10px; color: var(--muted); font-size: .8125rem; line-height: 1.5; }
+.odc-layout { display: grid; grid-template-columns: minmax(150px, .7fr) minmax(0, 3fr); gap: clamp(24px, 5vw, 72px); padding-block: 20px 90px; }
+.odc-layout aside { min-width: 0; }
+.odc-nav { position: sticky; inset-block-start: 20px; padding-block-start: 8px; }
+.odc-nav p { color: var(--muted); font-weight: 700; font-size: .8125rem; margin-block-end: 6px; }
+.odc-nav ul { list-style: none; margin: 0; padding: 0; }
+.odc-nav a { display: inline-flex; align-items: center; min-height: 44px; font-size: .875rem; }
+.odc-nav a:hover, .odc-source:hover { color: var(--gold); }
+.odc-story { min-width: 0; }
+.odc-story section { scroll-margin-block-start: 28px; margin-block-end: clamp(52px, 9vw, 92px); }
+.odc-story h2 { font-size: clamp(1.75rem, 4vw, 2.8rem); line-height: 1.12; letter-spacing: -.043em; margin-block-end: 18px; }
+.odc-story h3 { font-size: clamp(1.2rem, 2.5vw, 1.55rem); line-height: 1.24; letter-spacing: -.024em; margin-block-end: 8px; }
+.odc-story .odc-evidence-heading { margin-block-start: 24px; }
+.odc-story p { max-width: 65ch; overflow-wrap: break-word; }
+.odc-story p + p { margin-block-start: 12px; }
+.odc-links { display: flex; flex-wrap: wrap; gap: 0 20px; margin-block-start: 8px; }
+.odc a.odc-source { color: var(--teal); display: inline-flex; align-items: center; min-height: 44px; font-size: .875rem; font-weight: 650; }
+.odc a.odc-source:hover { color: var(--gold); }
+.odc-pipeline { list-style: none; padding: 0; margin: 20px 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.odc-pipeline li { display: grid; align-content: start; gap: 5px; padding: 16px; border-block-start: 2px solid var(--gold); background: var(--panel); border-radius: 4px 4px 10px 10px; }
+.odc-pipeline span { color: var(--muted); font-size: .875rem; line-height: 1.5; }
+.odc-timeline { list-style: none; margin: 24px 0 0; padding: 0; }
+.odc-timeline li { display: grid; grid-template-columns: minmax(110px, .85fr) minmax(0, 4fr); gap: 18px; padding-block: 21px; border-block-start: 1px solid var(--edge); }
+.odc-date { padding-block-start: 2px; letter-spacing: .01em; }
+.odc-evidence { color: var(--muted); font-size: .9375rem; }
+.odc-stats dt { font-size: .875rem; color: var(--gold); font-weight: 650; }
+.odc-stats dd { margin: 0; }
+.odc-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 22px 0 0; }
+.odc-stats div { display: flex; flex-direction: column-reverse; justify-content: start; align-items: start; gap: 4px; padding: 12px; border-block-start: 1px solid var(--edge); }
+.odc-stats dd { color: var(--ink); font-size: clamp(1.5rem, 4vw, 2.5rem); font-weight: 720; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.odc-stats dt { color: var(--muted); }
+.odc-chart { padding: clamp(16px, 3vw, 24px); border: 1px solid var(--edge); background: var(--panel); border-radius: 10px; margin-block: 24px; }
+.odc-chart figcaption { font-weight: 700; }
+.odc-chart ul { display: grid; gap: 10px; list-style: none; margin: 14px 0 0; padding: 0; }
+.odc-chart li { display: grid; grid-template-columns: 3em minmax(0, 1fr) 2ch; gap: 10px; align-items: center; font-size: .875rem; font-variant-numeric: tabular-nums; }
+.odc-bar { height: 10px; background: var(--site-soft); border-radius: 6px; }
+.odc-bar span { display: block; height: 100%; background: var(--teal); border-radius: inherit; }
+.odc-trends { background: var(--site-panel); }
+.odc-trends-heading { display: flex; justify-content: space-between; align-items: start; flex-wrap: wrap; gap: 14px; }
+.odc-trends-heading #odc-trend-title { font-size: 1.25rem; }
+.odc-trends-heading .odc-caption { margin-block-start: 3px; font-weight: 400; }
+.odc-trend-peak { display: grid; gap: 2px; }
+.odc-trend-peak span { color: var(--muted); font-size: .75rem; }
+.odc-trend-peak strong { color: var(--gold); font-size: 1.75rem; line-height: 1; font-variant-numeric: tabular-nums; }
+.odc-trend-legend { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-block: 16px; color: var(--muted); font-size: .8125rem; }
+.odc-trend-legend span { display: inline-flex; align-items: center; gap: 7px; }
+.odc-trend-legend i { width: 9px; height: 9px; border-radius: 2px; }
+.odc-open-color { background: var(--gold); }
+.odc-tripper-color { background: #407f9a; }
+.odc-trend-frame { display: grid; grid-template-columns: 2rem minmax(0, 1fr); grid-template-rows: clamp(118px, 25vw, 196px) auto; gap: 7px; font-variant-numeric: tabular-nums; }
+.odc-trend-y { display: flex; flex-direction: column; justify-content: space-between; color: var(--muted); font-size: .75rem; line-height: 1; }
+.odc-trend-plot { position: relative; border-block: 1px solid var(--edge); background: linear-gradient(var(--edge), var(--edge)) center / 100% 1px no-repeat; }
+.odc-trend-fill, .odc-trend-mark, .odc-trend-dot { position: absolute; }
+.odc-trend-fill { inset: 0; }
+.odc-tripper-area { background: #407f9a; opacity: .65; }
+.odc-open-area { background: var(--gold); opacity: .55; }
+.odc-trend-mark { top: 0; bottom: 0; border-inline-start: 1px dashed var(--gold); opacity: .8; }
+.odc-trend-dot { top: 0; width: 9px; height: 9px; transform: translate(-50%, -50%); background: var(--gold); border: 1px solid var(--base); border-radius: 50%; }
+.odc-trend-months { grid-column: 2; display: flex; justify-content: space-between; gap: 3px; color: var(--muted); font-size: clamp(.625rem, 2vw, .75rem); }
+.odc-trend-details { margin-block-start: 12px; }
+.odc-trend-details summary { cursor: pointer; padding-block: 10px; color: var(--teal); font-size: .875rem; font-weight: 650; min-height: 44px; }
+.odc-trend-details summary:focus-visible { outline: 2px solid var(--teal); outline-offset: 4px; }
+.odc-trend-details table { border-collapse: collapse; width: 100%; text-align: left; font-size: .8125rem; margin-block: 8px; }
+.odc-trend-details caption { color: var(--muted); text-align: left; padding-block-end: 6px; }
+.odc-trend-details th, .odc-trend-details td { border-block-end: 1px solid var(--edge); padding: 6px 5px; font-variant-numeric: tabular-nums; }
+.odc-reels { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-block: 14px 8px; }
+.odc-reel { min-width: 0; display: flex; flex-direction: column; align-items: start; gap: 7px; border: 1px solid var(--edge); border-radius: 9px; background: var(--panel); padding: 13px; }
+.odc-reel h4 { margin: 0; line-height: 1.3; }
+.odc-reel h4 .odc-source { line-height: 1.3; }
+.odc-reel p { font-size: .8125rem; line-height: 1.5; margin: 0; }
+.odc-reel-date { color: var(--muted); }
+.odc-reel p.odc-reel-counts { margin-block-start: auto; padding-block-start: 8px; font-variant-numeric: tabular-nums; color: var(--muted); }
+.odc-reel-counts strong { color: var(--gold); }
+.odc-repost-archive { margin-block-start: 28px; }
+.odc-repost-archive .odc-cohorts li { grid-template-columns: minmax(5.8rem, auto) minmax(0, 1fr) 2ch; }
+.odc-view-share li { grid-template-columns:minmax(0,8rem) minmax(1.8rem,1fr) 5ch; }
+.odc-view-share li small { display:block; color:var(--muted); font-size:.72rem; margin-top:3px; }
+.odc-reel-views li { grid-template-columns: minmax(0, 10.25rem) minmax(1.8rem, 1fr) 5ch; }
+.odc-reel-views li a { display: inline-flex; align-items: center; min-height: 44px; overflow-wrap: anywhere; }
+.odc-reddit-chart li { grid-template-columns: minmax(0, 10rem) minmax(1.8rem, 1fr) 5ch; }
+.odc-reddit-chart li a { min-height: 44px; display: flex; flex-direction: column; justify-content: center; line-height: 1.35; }
+.odc-reddit-chart small { display: block; color: var(--muted); font-size: .75rem; margin-top: 3px; }
+.odc-table-scroll { overflow-x: auto; border: 1px solid var(--edge); border-radius: 9px; margin-block: 20px; }
+.odc-table-scroll:focus-visible { outline: 2px solid var(--teal); outline-offset: 4px; }
+.odc-reddit-table { border-collapse: collapse; width: 100%; font-size: .8125rem; text-align: left; font-variant-numeric: tabular-nums; }
+.odc-reddit-table caption { text-align: left; color: var(--muted); padding: 12px; }
+.odc-reddit-table th, .odc-reddit-table td { padding: 10px 12px; border-block-start: 1px solid var(--edge); }
+.odc-reddit-table thead th { background: var(--site-soft); font-weight: 650; }
+.odc-reddit-table tbody th { min-width: 9rem; font-weight: 650; }
+.odc-reddit-table a { display: inline-flex; align-items: center; min-height: 44px; }
+.odc-repost-list { list-style: none; margin: 12px 0 0; padding: 0; }
+.odc-repost-list li { border-block-start: 1px solid var(--edge); padding-block: 12px; display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(168px, 1fr); column-gap: 14px; }
+.odc-repost-list li > .odc-caption { grid-column: 1 / -1; }
+.odc-repost-credit { color: var(--muted); font-size: .8125rem; overflow-wrap: anywhere; }
+.odc-repost-list dl { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 5px; margin: 10px 0 0; font-size: .8125rem; font-variant-numeric: tabular-nums; }
+.odc-repost-list dt { color: var(--muted); font-size: .75rem; }
+.odc-repost-list dd { margin: 0; font-weight: 650; }
+.odc-story .odc-end { margin-block-end: 0; }
+@media (max-width: 740px) {
+    .odc-reels { grid-template-columns: minmax(0, 1fr); }
+    .odc-hero, .odc-layout { grid-template-columns: minmax(0, 1fr); }
+    .odc-hero { padding-block-end: 30px; }
+    .odc-hero-figure { max-width: 430px; }
+    .odc-nav { position: static; border-block: 1px solid var(--edge); padding-block: 10px 4px; }
+    .odc-nav ul { display: flex; flex-wrap: wrap; column-gap: 16px; }
+}
+@media (max-width: 460px) {
+    .odc-repost-list li { grid-template-columns: minmax(0,1fr); }
+    .odc-pipeline, .odc-timeline li { grid-template-columns: minmax(0, 1fr); }
+    .odc-pipeline li { border-block-start: 0; border-inline-start: 2px solid var(--gold); }
+    .odc-timeline li { gap: 6px; }
+    .odc-stats { gap: 6px; }
+    .odc-stats div { padding-inline: 4px; }
+}
+
+.odc .odc-layout{display:block;max-width:800px;padding-inline:40px;padding-block:24px 48px}
+.odc .odc-nav{position:static;border-block:1px solid var(--site-edge);padding-block:12px;margin-bottom:44px}
+.odc .odc-nav ul{display:flex;flex-wrap:wrap;gap:2px 22px}
+.odc .odc-nav a{font-size:13px}
+.odc .odc-takeaways{padding-inline-start:20px;margin-block:24px 0}.odc-takeaways li+li{margin-top:8px}
+.odc-project-group{margin-block:24px 0}
+.odc .odc-project-group h3{margin:0 0 12px}
+.odc-project-lineage{display:grid;gap:12px}
+.odc-project-lineage article{min-width:0;padding:clamp(16px,3vw,24px);border:1px solid var(--edge);background:var(--site-panel);border-radius:8px;overflow-wrap:anywhere}
+.odc .odc-project-lineage h4{margin:0 0 6px;font-size:1.05rem;color:var(--site-ink)}
+@media(max-width:650px){
+    .odc .odc-project-group{margin-block-start:20px}
+    .odc .odc-story .odc-project-group h3{font-size:18px;margin-block-end:6px}
+    .odc-project-lineage{gap:0}
+    .odc-project-lineage article{padding:9px 0;border:0;border-top:1px solid var(--edge);border-radius:0;background:transparent}
+    .odc .odc-project-lineage h4{font-size:16px;line-height:1.35;margin-block-end:3px}
+    .odc .odc-story .odc-project-lineage p{margin:0;font-size:14px;line-height:1.5}
+    .odc-project-lineage .odc-links{gap:0 12px;margin:2px 0 0}
+    .odc .odc-project-lineage .odc-links a{min-height:32px;font-size:12px;line-height:1.4}
+}
+.odc-wallpaper-settings{margin:24px 0;scroll-margin-top:24px}
+.odc-wallpaper-settings img{display:block;width:100%;height:auto;border:1px solid var(--edge);border-radius:8px}
+.odc-wallpaper-settings figcaption{margin-top:8px;color:var(--muted);font-size:.8125rem;line-height:1.65}
+.odc-archive-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.odc-archive-pair .odc-wallpaper-settings,.odc-hardware-photo{margin:4px 0 16px}
+.odc-hardware-photo{max-width:420px}
+@media(max-width:490px){.odc-archive-pair{grid-template-columns:1fr}}
+.odc .odc-lead{max-width:none;font-size:17px;line-height:1.85;color:var(--site-muted)}
+.odc .odc-story h2{font-size:30px;line-height:1.3;letter-spacing:-.035em;font-weight:600;margin-block:40px 18px}
+.odc .odc-story h3{font-size:23px;line-height:1.4;font-weight:600}
+.odc .odc-story h4{font-size:17px;font-weight:600}
+.odc .odc-story p{font-size:16px;line-height:1.85;max-width:none}
+.odc .odc-story .odc-caption,.odc .odc-reel p{font-size:12px;line-height:1.7}
+.odc .odc-chart{background:var(--site-panel);border-radius:4px}
+.odc .odc-reels{grid-template-columns:1fr}
+.odc .odc-reel{border-radius:4px}
+.odc .odc-trends-page{max-width:800px;padding-block:0 48px}
+.odc .ods-article-header h1{font-size:clamp(34px,4.1vw,56px);line-height:1.18;letter-spacing:-.045em;font-weight:700;margin:0 0 16px}
+.odc .ods-related h2{font-size:30px;line-height:1.25;letter-spacing:-.035em;font-weight:600}
+.odc .ods-related h3{font-size:20px;font-weight:600}
+@media(max-width:650px){.odc .odc-layout{padding-inline:22px}.odc .odc-story h2{font-size:26px}.odc .odc-story h3{font-size:21px}.odc .odc-lead{font-size:16px}}
+
+.odc .odc-source,.odc .odc-nav a,.odc .odc-trends-nav a,.odc .odc-return a,.odc .odc-repost-credit a{color:var(--site-link)}
+.ods-section-stack>.ods-archive-overview,.odc .odc-trends-nav,.odc .odc-instagram-section>.odc-repost-archive{margin-block:0}
+.odc .odc-story.ods-section-stack>section,.odc .odc-story section.odc-project-group{margin-block-end:0}
+.odc .odc-story h2{margin-block:0 var(--site-heading-gap)}
+.odc .odc-nav{margin-bottom:var(--site-section-gap)}
+.odc .odc-trends-page,.odc .odc-layout{padding-block-end:0}
+.odc .odc-return{padding-block-start:0}
+.odc .odc-story .ods-cover{padding-inline:0;margin-block:12px 0}
+.odc .odc-post-launch h3{margin:0 0 8px;font-size:18px}
+.odc .odc-post-launch .odc-caption{margin-block-start:8px}
+</style><a class="odc-skip" href="#case-study">Skip to case study</a><header class="ods-header ods-wrap" id="top"><a class="ods-brand" href="/opendash/" aria-label="Open Dash home">Open Dash.</a><div class="ods-header-controls"><nav class="ods-nav" aria-label="Main navigation"><a href="/opendash/case-study/" aria-current="page">The story</a><a href="/opendash/reels/">Rider showcase</a><a href="/opendash/trends/">Trends</a></nav><div class="ods-theme-control"><button class="ods-theme-button" type="button" title="Theme: Hanle Black. Switch to Light" aria-label="Theme: Hanle Black. Switch to Light"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="m5 16 5-7 4 6 2-3 3 4M10 9l1 4 2-1"></path></svg></button><span class="ods-theme-label" aria-hidden="true">Theme</span><span class="ods-sr-only" aria-live="polite">Hanle Black<!-- --> theme</span></div></div></header><main id="case-study" tabindex="-1"><div class="ods-article-header ods-wrap"><h1>The Open Dash story</h1><p class="ods-metadata">Archived project · 2026</p><p class="ods-article-deck">I built Open Dash to put my own wallpaper on my Himalayan 450 and see maps with the phone screen off. It later became a phone app for routes, rides, and bike upkeep.</p></div><div class="odc-wrap odc-layout"><aside><nav class="odc-nav" aria-label="Case study sections"><p>On this page</p><ul><li><a href="#origin">Origin</a></li><li><a href="#design">How it worked</a></li><li><a href="#versions">Versions</a></li><li><a href="#testing">Testing</a></li><li><a href="#response">Community</a></li><li><a href="#status">Archive</a></li></ul></nav></aside><article class="odc-story ods-section-stack" aria-label="Open Dash project history"><section id="origin" aria-labelledby="origin-title"><h2 id="origin-title">I wanted my own wallpaper on the dash</h2><p>I also wanted navigation to work with the phone screen off. Keeping the map open on the phone meant more heat, battery use, and lag.</p><figure id="wallpaper-settings" class="odc-wallpaper-settings"><img src="/opendash/media/app/dash-wallpaper-settings.webp" width="1440" height="760" loading="lazy" decoding="async" alt="Original Dash Wallpaper settings showing the default idle screen, support for up to five media items, and an Add media button."/><figcaption>Original app screenshot · June 26, 2026. The early build used this panel to add media for the idle dash. <a href="/opendash/#wallpaper-archive">See the archived designs</a>.</figcaption></figure><details id="wallpaper-design" class="odc-trend-details"><summary>How the wallpaper artwork was shaped</summary><div class="odc-archive-pair"><figure class="odc-wallpaper-settings"><img src="/opendash/media/wallpapers/dash-artboard.webp" width="1000" height="583" loading="lazy" decoding="async" alt="A blank semicircular artboard with a flat bottom edge."/><figcaption>Original semicircular artboard.</figcaption></figure><figure class="odc-wallpaper-settings"><img src="/opendash/media/wallpapers/hanle.webp" width="1000" height="583" loading="lazy" decoding="async" alt="The Hanle wallpaper places a motorcycle and a starry sky inside the semicircular shape."/><figcaption>Hanle, one of the July 2026 designs.</figcaption></figure></div></details><p>NorthStar and better-dash showed what was possible. I added wallpaper controls and brought rides, expenses, and maintenance into the app.</p><div class="odc-links"><a class="odc-source" href="https://subtlesayak.github.io/articles.html#First%20Article">Read the creator’s account</a><a class="odc-source" href="https://www.reddit.com/r/Himalayan450/comments/1udo7em/open_dash_what_couldve_been/">Project introduction</a><a class="odc-source" href="https://github.com/subtlesayak/open-dash/blob/a55fa904cdad5f76f91ccbcb1f2d4ab673eedcf7/NOTICE">Project attribution</a></div></section><section id="design" aria-labelledby="design-title"><h2 id="design-title">How the dash got its map</h2><p>Open Dash drew a separate map for the bike, so the phone screen could stay off.</p><ol class="odc-pipeline"><li><strong>Plan</strong><span>Make a route from the destination.</span></li><li><strong>Draw</strong><span>Fit the map to the dash.</span></li><li><strong>Send</strong><span>Show it on the dash over Wi-Fi.</span></li></ol><p>A working preview on the phone only proved that the map was drawn. The connection and playback on the bike still had to work.</p></section><section id="versions" aria-labelledby="versions-title"><h2 id="versions-title">Versions and turning points</h2><ol class="odc-timeline"><li><div class="odc-date">June 17, 2026</div><div><h3>The first working dash build</h3><p>The first saved build showed maps, changing routes, and voice directions working on my Tripper Dash.</p><details class="odc-trend-details"><summary>Source and test notes</summary><p class="odc-evidence">The README documents a working physical setup by June 17. It does not give the date of the first successful run, a test duration, or a list of other compatible displays.</p><p class="odc-caption">Record: <!-- -->June 17 project notes, revision efbaef5</p></details></div></li><li><div class="odc-date">June 21, 2026</div><div><h3>The first public wallpaper reveal</h3><p>Riders asked how to add their own photos and whether the normal bike readouts would stay visible.</p><details class="odc-trend-details"><summary>Source and test notes</summary><p class="odc-evidence">The dated Reddit post documents the public reveal. It leaves the precise app build and phone setup unspecified.</p><a class="odc-source" href="https://www.reddit.com/r/Himalayan450/comments/1ubtdz2/happy_motorcycle_day/">Read the June 21 reveal</a></details></div></li><li><div class="odc-date">June 22, 2026</div><div><h3>1.3 Beta 2 and the ride controls</h3><p>The beta improved location tracking and put ride history on the home screen. Its notes also list music and call controls.</p><details class="odc-trend-details"><summary>Source and test notes</summary><p class="odc-evidence">These are recorded changes from the archived changelog. Test runs for media controls and calling are still unconfirmed here.</p><p class="odc-caption">Record: <!-- -->June 22 release record, revision e0c2178</p></details></div></li><li><div class="odc-date">June 23–24, 2026</div><div><h3>A rider reports a connection problem</h3><p>The app got a fresh look. A Guerrilla 450 rider reported that their Android 11 phone could show the map but could not send it to the dash.</p><details class="odc-trend-details"><summary>Source and test notes</summary><p class="odc-evidence">The June 24 report describes both the failed automatic pairing attempt and the unsuccessful manual workaround.</p><a class="odc-source" href="https://github.com/subtlesayak/open-dash/issues/1">Read the pairing issue</a></details></div></li><li><div class="odc-date">June 26, 2026</div><div><h3>A rider confirms the fix</h3><p>The same rider confirmed that an update fixed the connection on their setup.</p><details class="odc-trend-details"><summary>Source and test notes</summary><p class="odc-evidence">The June 26 release commit for code 16 records a ColorOS fallback and a currency selector. The successful retest comment does not name the exact APK or report a longer ride test.</p><a class="odc-source" href="https://github.com/subtlesayak/open-dash/issues/1#issuecomment-4809244280">Read the rider’s June 26 retest</a></details></div></li><li><div class="odc-date">July 8, 2026</div><div><h3>Why I changed the public app</h3><p>After talking with Royal Enfield, I announced that future public versions would drop dash connection, navigation on the dash, and dash wallpapers.</p><details class="odc-trend-details"><summary>Source and test notes</summary><p class="odc-evidence">The public announcement records my account of the conversations and the decision I shared with riders.</p><a class="odc-source" href="https://www.reddit.com/r/Himalayan450/comments/1uqjxjq/open_dash_update_what_it_is_going_to_be/">Read the July 8 announcement</a></details></div></li><li><div class="odc-date">July 9, 2026</div><div><h3>Version 1.3.5 appears</h3><p>Version 1.3.5 appeared on GitHub. Its July app file predates the September code.</p><details class="odc-trend-details"><summary>Source and test notes</summary><p class="odc-evidence">The APK upload dates to July 9. The release now points to source committed in September, so the current tag alone cannot establish the contents of the earlier binary.</p><p class="odc-caption">Record: <!-- -->Archived v1.3.5 release record</p></details></div></li><li><div class="odc-date">September 21, 2026</div><div><h3>The published code becomes phone-only</h3><p>The published code kept phone features such as routes, ride records, and bike upkeep.</p><details class="odc-trend-details"><summary>Source and test notes</summary><p class="odc-evidence">The repository history and updated release notes document the new source. The July APK stayed attached to v1.3.5.</p><p class="odc-caption">Record: <!-- -->September 21 source record, revision a55fa90</p></details></div></li></ol><details id="theme-evolution" class="odc-trend-details"><summary>How the theme picker changed</summary><div class="odc-archive-pair"><figure class="odc-wallpaper-settings"><img src="/opendash/media/app/theme-palette-early.webp" width="900" height="859" loading="lazy" decoding="async" alt="The early theme list shows named palettes with color swatches and Hanle Black selected."/><figcaption>June 2026 · The early picker listed named palettes and their colors.</figcaption></figure><figure class="odc-wallpaper-settings"><img src="/opendash/media/app/theme-preview-later.webp" width="797" height="900" loading="lazy" decoding="async" alt="The later Appearance screen shows theme cards with miniature interface previews."/><figcaption>July 13, 2026 · Appearance showed miniature previews of each theme.</figcaption></figure></div></details></section><section id="testing" aria-labelledby="testing-title"><h2 id="testing-title">What worked on real bikes</h2><p>My dash worked on June 17. Another Himalayan 450 rider using the same dash software reported that their connection timed out.</p><p>A Guerrilla 450 rider confirmed a connection fix. In a separate experiment, I noticed map lag without measuring it.</p><details id="hardware-photo" class="odc-trend-details"><summary>See the June 28 hardware test photo</summary><figure class="odc-wallpaper-settings odc-hardware-photo"><img src="/opendash/media/app/physical-dash-music.webp" width="900" height="892" loading="lazy" decoding="async" alt="A parked motorcycle’s physical Tripper Dash shows the Music tile and a zero speed reading."/><figcaption>Cropped test photo · June 28, 2026. The parked dash shows its Music tile. The still captures the display state at that moment.</figcaption></figure></details><h3 class="odc-evidence-heading">A wallpaper on a parked Guerrilla 450</h3><p>The GRR Life’s June 24 video shows a custom image on a parked Guerrilla 450. The video leaves the app and dash software versions unspecified.</p><a class="odc-source" href="https://www.instagram.com/reel/DZ9sShoIERo/">Watch the June 24 wallpaper demo</a><details class="odc-trend-details"><summary>Test reports and release notes</summary><div class="odc-links"><a class="odc-source" href="https://www.reddit.com/r/Himalayan450/comments/1udobcz/videos_on_a_dash/">Read the June 23 video experiment</a><a class="odc-source" href="https://www.reddit.com/r/Himalayan450/comments/1udo7em/open_dash_what_couldve_been/">Himalayan 450 compatibility discussion</a><a class="odc-source" href="https://github.com/subtlesayak/open-dash/issues/1">ColorOS failure report</a><a class="odc-source" href="https://github.com/subtlesayak/open-dash/issues/1#issuecomment-4809244280">Reporter’s confirmation</a></div></details></section><section id="response" aria-labelledby="response-title"><h2 id="response-title">How riders responded</h2><p>Riders shared dashboard demos, asked about setup, and helped test pairing.</p><p id="reel-analysis"><a class="odc-source" href="/opendash/trends/">Explore trends and community response</a></p></section><section class="odc-end" id="status" aria-labelledby="status-title"><h2 id="status-title">The project archive</h2><p>Open Dash is archived. This site preserves the history, rider videos, and public response. It does not provide app downloads.</p><details class="odc-trend-details"><summary>See the phone app screens</summary><figure class="ods-cover ods-wrap"><img src="/opendash/media/app/editorial-hero.webp" width="1736" height="906" alt="Open Dash Vehicles and Garage views on two Android phones." loading="lazy"/><figcaption>Product visualization based on the June 2026 app screens. <a href="/opendash/media/app/vehicles.webp">Vehicles screenshot</a> · <a href="/opendash/media/app/garage.webp">Garage screenshot</a></figcaption></figure></details><div class="odc-links"><a class="odc-source" href="https://github.com/subtlesayak/open-dash/blob/a55fa904cdad5f76f91ccbcb1f2d4ab673eedcf7/NOTICE">Read the project notice</a><a class="odc-source" href="https://www.reddit.com/r/Himalayan450/comments/1uqjxjq/open_dash_update_what_it_is_going_to_be/">Read the scope-change announcement</a><a class="odc-source" href="https://github.com/subtlesayak/open-dash/issues/6">Read the offline routes request</a></div></section></article></div><section class="ods-related ods-wrap" aria-labelledby="ods-related-title"><h2 id="ods-related-title">Keep exploring</h2><div><article><h3><a href="/opendash/reels/">Rider showcase</a></h3><p>Watch the original rider demos and meet their creators.</p></article><article><h3><a href="/opendash/trends/">Trends</a></h3><p>Explore the public response, with dated sources and context.</p></article></div></section></main><footer class="ods-footer ods-wrap"><div class="ods-footer-inner"><div><a class="ods-footer-brand" href="/opendash/">Open Dash.</a><p class="ods-disclaimer">Archived, independent project. Open Dash is not affiliated with, sponsored by, or endorsed by Royal Enfield, Eicher Motors, or any of their subsidiaries. This site provides no app downloads.</p></div><nav class="ods-footer-nav" aria-labelledby="ods-footer-archive"><p id="ods-footer-archive">Explore the archive</p><a href="/opendash/">Home</a><a href="/opendash/case-study/" aria-current="page">The story</a><a href="/opendash/reels/">Rider showcase</a><a href="/opendash/trends/">Trends</a></nav><nav class="ods-footer-nav" aria-labelledby="ods-footer-project"><p id="ods-footer-project">Project links</p><a href="https://subtlesayak.github.io/">Portfolio</a><a href="https://github.com/subtlesayak/open-dash/blob/a55fa904cdad5f76f91ccbcb1f2d4ab673eedcf7/NOTICE">Project notice</a><a href="https://www.instagram.com/open.dash/">Instagram</a><a href="#top">Back to top</a></nav></div></footer></div></div>
+<script type="module" src="/opendash/assets/site-P4VGUE66.js"></script>
+</body>
+</html>
