@@ -18,7 +18,7 @@ function countPageview(websiteId, allowedPaths) {
   tracker.dataset.domains = page.hostname;
   tracker.dataset.excludeSearch = 'true';
   tracker.dataset.excludeHash = 'true';
-  tracker.addEventListener('load', () => {
+  function send(name, data) {
     try {
       window.umami?.track(defaults => ({
         website: websiteId,
@@ -27,8 +27,35 @@ function countPageview(websiteId, allowedPaths) {
         referrer,
         screen: defaults.screen,
         language: defaults.language,
+        ...(name ? {name, data} : {}),
       }))?.catch?.(() => {});
     } catch {}
-  }, {once: true});
+  }
+
+  function trackClick(event) {
+    const link = event.target.closest?.('a[href]');
+    if (!link) return;
+    if (link.protocol === 'mailto:') return send('portfolio_contact', {channel: 'email'});
+    if (link.classList.contains('resume-button')) return send('portfolio_resume');
+    if (link.origin === production) {
+      const target = link.pathname.replace(/\/index\.html$/, '/');
+      if (target.startsWith('/open-resolve-list/')) return send('portfolio_resolve');
+      if (target === path || !allowedPaths.includes(target)) return;
+      const destination = target === '/' ? 'home' : target.split('/').pop().replace(/\.html$/, '');
+      const name = target.startsWith('/Projects/') ? 'portfolio_project' : 'portfolio_navigation';
+      return send(name, {destination});
+    }
+    if (link.protocol === 'https:') {
+      const host = link.hostname.replace(/^www\./, '');
+      const channels = ['github.com', 'behance.net', 'linkedin.com', 'instagram.com', 'youtube.com'];
+      send('portfolio_outbound', {channel: channels.includes(host) ? host : 'other'});
+    }
+  }
+
+  document.addEventListener('click', trackClick, true);
+  document.addEventListener('auxclick', event => {
+    if (event.button === 1) trackClick(event);
+  }, true);
+  tracker.addEventListener('load', () => send(), {once: true});
   document.head.append(tracker);
 }
